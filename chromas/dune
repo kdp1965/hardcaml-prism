@@ -1,0 +1,5 @@
+(executables
+ (names uart_tx can_tx uart_rx hdlc_rx hdlc_tx i2c_master ps2_host spw_tx
+  spw_fct_stub fifo_loop edge sdadc counter const_tab sdadc2 sddac2 sddac eth_rx mfm_flux vga_ln prbs_gen count3 pio vga_px mfm_play encoder cnt_paths gpio24 prbs_chk spislave can_rx m1553_tx i2c_slave m1553_rx ws2812 onewire jtag_master spi_master eth_tx spw_rx swd_host mfm_dec usb_fs_host ps2_host_deb usb_ls_host adpcm lin_slave usb_fs usb_ls)
+ (libraries prism_chroma hardcaml core stdio)
+ (preprocess (pps ppx_jane)))

@@ -1,0 +1,6 @@
+(executable
+ (name prismc)
+ (public_name prismc)
+ (package prism_chroma)
+ (libraries prism_chroma hardcaml core stdio)
+ (preprocess (pps ppx_jane)))

@@ -1,0 +1,7 @@
+; the table comparator goes into the switch's bin as prism_table_equiv,
+; so a chroma directory outside this repo (the design repo's
+; chromas_hardcaml/) can check its tables against yosys-prism's.
+(install
+ (section bin)
+ (package prism_chroma)
+ (files (table_equiv.py as prism_table_equiv)))

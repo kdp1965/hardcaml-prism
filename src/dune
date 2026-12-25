@@ -1,0 +1,5 @@
+(library
+ (name prism_chroma)
+ (public_name prism_chroma)
+ (libraries hardcaml core stdio)
+ (preprocess (pps ppx_jane)))
