@@ -4,6 +4,7 @@
 (maintainers "Ken Pettit (https://github.com/kdp1965)")
 (authors "Ken Pettit")
 (source (github kdp1965/hardcaml-prism))
+(license Apache-2.0)
 
 (package
  (name prism_chroma)

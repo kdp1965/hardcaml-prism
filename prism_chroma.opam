@@ -3,6 +3,7 @@ opam-version: "2.0"
 synopsis: "PRISM chromas in OCaml / Hardcaml, compiled to the STEW table"
 maintainer: ["Ken Pettit (https://github.com/kdp1965)"]
 authors: ["Ken Pettit"]
+license: "Apache-2.0"
 homepage: "https://github.com/kdp1965/hardcaml-prism"
 bug-reports: "https://github.com/kdp1965/hardcaml-prism/issues"
 depends: [
