@@ -1,6 +1,9 @@
 (lang dune 3.0)
 (name prism_chroma)
 (generate_opam_files true)
+(maintainers "Ken Pettit (https://github.com/kdp1965)")
+(authors "Ken Pettit")
+(source (github kdp1965/hardcaml-prism))
 
 (package
  (name prism_chroma)
